@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈浩玮诚挚邀请您使用豆包工作</title>
+<meta name="description" content="AI 新时代，我们用豆包工作。从写文档、做表格、画 PPT，到定时任务、自动整理文件，一个 Agent 帮你干完。">
+<meta property="og:title" content="陈浩玮诚挚邀请您使用豆包工作">
+<meta property="og:description" content="AI 新时代，我们用豆包工作。下载电脑版，新用户领 30 天免费体验。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#1d1d1f; --ink-2:#6e6e73; --line:rgba(0,0,0,.08);
+    --blue:#0071e3; --blue-deep:#0066cc; --card:rgba(255,255,255,.72);
+    --radius:26px; --maxw:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink); background:#f5f6f8;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.5;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; min-height:100vh; display:flex; flex-direction:column;
+    background:url("assets/bg.jpg") center/cover no-repeat fixed;
+  }
+  .hero::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(180deg,rgba(255,255,255,.42) 0%,rgba(255,255,255,.62) 45%,rgba(245,246,248,.92) 88%,#f5f6f8 100%);
+  }
+  .hero > *{position:relative; z-index:1}
+
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:22px 0; font-size:14px; letter-spacing:.01em;
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-weight:600}
+  .brand .dot{
+    width:26px;height:26px;border-radius:9px;
+    background:linear-gradient(145deg,#4facfe,#0071e3 70%);
+    box-shadow:0 6px 16px rgba(0,113,227,.35);
+  }
+  nav .navlinks{display:flex;align-items:center;gap:26px;color:var(--ink-2)}
+  nav .navlinks a:hover{color:var(--ink)}
+  .nav-cta{
+    background:var(--ink); color:#fff; padding:8px 16px; border-radius:999px;
+    font-size:13px; font-weight:500;
+  }
+
+  .hero-body{padding:64px 0 88px; max-width:860px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;color:var(--ink-2);letter-spacing:.08em;
+    background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.9);
+    padding:7px 14px;border-radius:999px;backdrop-filter:blur(14px);
+  }
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:#34c759;display:inline-block}
+  h1{
+    font-size:clamp(38px,6.2vw,74px); line-height:1.08; letter-spacing:-.035em;
+    font-weight:700; margin:26px 0 0;
+  }
+  h1 .name{white-space:nowrap}
+  h1 .hl{
+    background:linear-gradient(100deg,#0a84ff,#5ac8fa 55%,#0a84ff);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .lede{
+    margin:24px 0 0; font-size:clamp(17px,2vw,21px); color:#3a3a3d;
+    max-width:640px; letter-spacing:-.01em;
+  }
+  .lede b{color:var(--ink)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 26px;border-radius:999px;font-size:16px;font-weight:500;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn-dark{background:var(--ink);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.16)}
+  .btn-dark:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+  .btn-ghost{background:rgba(255,255,255,.72);border:1px solid rgba(0,0,0,.08);backdrop-filter:blur(12px)}
+  .btn-ghost:hover{background:#fff}
+  .fineprint{margin-top:18px;font-size:13px;color:var(--ink-2)}
+
+  /* ---------- Cards ---------- */
+  section{padding:96px 0}
+  .sec-head{max-width:720px;margin-bottom:44px}
+  .sec-kicker{font-size:13px;color:var(--blue);letter-spacing:.1em;font-weight:600;text-transform:uppercase}
+  h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.03em;line-height:1.12;margin:12px 0 0;font-weight:700}
+  .sec-head p{color:var(--ink-2);font-size:17px;margin:14px 0 0}
+
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .card{
+    background:var(--card); border:1px solid rgba(255,255,255,.9);
+    border-radius:var(--radius); padding:28px 24px 24px;
+    box-shadow:0 1px 2px rgba(0,0,0,.04),0 18px 48px rgba(20,40,80,.08);
+    backdrop-filter:blur(22px); display:flex; flex-direction:column;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 26px 60px rgba(20,40,80,.14)}
+  .card .tag{font-size:12px;color:var(--ink-2);letter-spacing:.06em}
+  .card h3{font-size:20px;letter-spacing:-.02em;margin:8px 0 6px}
+  .card p{font-size:14px;color:var(--ink-2);margin:0 0 18px}
+  .card .push{margin-top:auto}
+  .qrbox{
+    background:#fff;border-radius:20px;padding:14px;align-self:center;
+    box-shadow:inset 0 0 0 1px rgba(0,0,0,.05);margin-bottom:16px;
+  }
+  .qrbox svg{display:block;width:158px;height:158px}
+  .link-pill{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    background:var(--ink);color:#fff;border-radius:999px;padding:12px 16px;
+    font-size:14px;font-weight:500;
+  }
+  .link-pill.light{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(0,0,0,.09)}
+  .link-pill:hover{opacity:.88}
+  .url-note{margin-top:10px;font-size:11.5px;color:#98989d;word-break:break-all;text-align:center}
+
+  /* ---------- Features ---------- */
+  .features{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 28px;margin-top:8px}
+  .feat .ico{
+    width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+    background:linear-gradient(160deg,#eef5ff,#e2ecff);margin-bottom:16px;
+  }
+  .feat .ico svg{width:22px;height:22px;stroke:#0071e3;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .feat h4{font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
+  .feat p{font-size:14px;color:var(--ink-2);margin:0}
+
+  /* ---------- Steps ---------- */
+  .steps{counter-reset:s}
+  .step{
+    display:flex;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);
+  }
+  .step:last-child{border-bottom:0}
+  .step .n{
+    flex:0 0 38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;
+    display:grid;place-items:center;font-size:14px;font-weight:600;
+  }
+  .step h4{margin:6px 0 4px;font-size:17px}
+  .step p{margin:0;color:var(--ink-2);font-size:14px}
+
+  /* ---------- Footer ---------- */
+  footer{padding:64px 0 48px;color:var(--ink-2);font-size:13px}
+  .foot-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid var(--line)}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--ink)}
+  .foot-bottom{margin-top:24px;line-height:1.7;max-width:760px}
+
+  @media (max-width:980px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .fgrid{grid-template-columns:repeat(2,1fr)}
+    .hero{background-attachment:scroll}
+  }
+  @media (max-width:560px){
+    section{padding:64px 0}
+    .grid{grid-template-columns:1fr}
+    .fgrid{grid-template-columns:1fr}
+    nav .navlinks a:not(.nav-cta){display:none}
+    .hero-body{padding:36px 0 64px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="https://www.doubao.com/work" target="_blank" rel="noopener">
+        <span class="dot" aria-hidden="true"></span> 豆包工作
+      </a>
+      <div class="navlinks">
+        <a href="#download">下载方式</a>
+        <a href="#why">能力</a>
+        <a href="#start">开始使用</a>
+        <a class="nav-cta" href="https://www.doubao.com/work" target="_blank" rel="noopener">立即下载</a>
+      </div>
+    </nav>
+
+    <div class="hero-body">
+      <span class="eyebrow"><i></i>AI 新时代 · 我们用豆包工作</span>
+      <h1><span class="name">陈浩玮</span>诚挚邀请您<br>使用 <span class="hl">豆包工作</span></h1>
+      <p class="lede">
+        从想法到交付：写文档、做表格、画 PPT、生成图片视频、搭网页建系统。
+        它还能在你不在电脑前时，替你操作电脑与浏览器——<b>让 AI 真正帮你干活</b>。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="https://www.doubao.com/work" target="_blank" rel="noopener">下载电脑版</a>
+        <a class="btn btn-ghost" href="#download">查看手机端获取方式</a>
+      </div>
+      <p class="fineprint">新用户下载电脑版或更新至最新版本，可免费领取 30 天订阅权益。</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="download">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Download</div>
+        <h2>四种方式，即刻开始</h2>
+        <p>网页注册、安卓扫码、苹果 App Store、电脑版下载，任选其一。所有链接均指向官方入口。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="tag">01 · WEB</div>
+          <h3>注册网页</h3>
+          <p>在浏览器打开官方站点，登录或注册豆包账号，即可进入豆包工作。</p>
+          <div class="push">
+            <a class="link-pill" href="https://www.doubao.com/work" target="_blank" rel="noopener">打开注册网页 →</a>
+            <div class="url-note">www.doubao.com/work</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="tag">02 · ANDROID</div>
+          <h3>安卓 APP</h3>
+          <p>用手机相机或浏览器扫码，前往官方下载页获取安卓安装包。</p>
+          <div class="qrbox" role="img" aria-label="安卓版下载二维码">
+            <!--QR_ANDROID-->
+          </div>
+          <div class="push">
+            <a class="link-pill light" href="https://www.doubao.com/download" target="_blank" rel="noopener">安卓下载页 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="tag">03 · iOS</div>
+          <h3>苹果 App Store</h3>
+          <p>扫码跳转 App Store，搜索「豆包」下载，登录同一账号即可继续。</p>
+          <div class="qrbox" role="img" aria-label="App Store 下载二维码">
+            <!--QR_IOS-->
+          </div>
+          <div class="push">
+            <a class="link-pill light" href="https://apps.apple.com/cn/app/id6459478672" target="_blank" rel="noopener">前往 App Store →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="tag">04 · DESKTOP</div>
+          <h3>电脑版下载</h3>
+          <p>Windows 与 macOS 客户端，是豆包工作能力最完整的形态。</p>
+          <div class="push">
+            <a class="link-pill" href="https://www.doubao.com/work" target="_blank" rel="noopener">下载电脑版 →</a>
+            <div class="url-note">www.doubao.com/work</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Capabilities</div>
+        <h2>为什么我推荐它</h2>
+        <p>不是又一个聊天框，而是一个能拆解目标、调用工具、把事做完的 Agent。</p>
+      </div>
+
+      <div class="fgrid">
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h4>Office 三件套</h4>
+          <p>文档、表格、PPT 从零生成，排版与格式都能直接交付。</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></div>
+          <h4>深度调研分析</h4>
+          <p>检索多方信息，交叉核对，产出可引用的研究报告。</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+          <h4>定时任务</h4>
+          <p>按预设时间自动执行分析、汇总与推送，早上打开就有结果。</p>
+        </div>
+        <div class="feat">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <h4>操作电脑与浏览器</h4>
+          <p>虚拟桌面里自动点按、填表、跨页操作，全程可见，随时接管。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Get started</div>
+        <h2>三步开始，今天就能用上</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><div><h4>下载并登录</h4><p>电脑版体验最完整；手机端可远程派发任务给电脑。</p></div></div>
+        <div class="step"><div class="n">2</div><div><h4>说出你的目标</h4><p>不必写提示词，像交代同事一样说明要交付什么。</p></div></div>
+        <div class="step"><div class="n">3</div><div><h4>看它把事做完</h4><p>中途可暂停、可接管、可让它按你的批注继续改。</p></div></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="https://www.doubao.com/work" target="_blank" rel="noopener">现在开始 →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <strong style="color:var(--ink)">豆包工作 · 邀请页</strong><br>
+        邀请人：陈浩玮 · 2026
+      </div>
+      <div class="foot-links">
+        <a href="https://www.doubao.com/work" target="_blank" rel="noopener">官方网站</a>
+        <a href="https://www.doubao.com/download" target="_blank" rel="noopener">下载中心</a>
+        <a href="https://apps.apple.com/cn/app/id6459478672" target="_blank" rel="noopener">App Store</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      本页为个人使用体验分享，非官方页面。页面中的下载与注册链接均跳转至豆包官方站点；
+      产品功能与权益以官方说明为准。背景图由 AI 生成。
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
